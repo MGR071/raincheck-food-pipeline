@@ -8,7 +8,7 @@ This project explores how food delivery sales and cancellations behave, includin
 ![Architecture diagram](docs/Raincheck%20Food%20Delivery%20Data%20Pipeline.drawio.png)
 
 ## Dashboard
-![Dashboard](dashboard/dashboard.png)
+![RainCheck dashboard](dashboard/raincheck.png)
 
 ## Findings (simulated data)
 | Day type | Avg orders per city per day | Cancellation % |
