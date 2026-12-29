@@ -23,6 +23,9 @@ show the pipeline carries it through correctly, not real-world behaviour.
 - A Lakeflow job runs seven tasks in dependency order (started manually).
 - Auto Loader ingests simulated order status events into Bronze.
 
+![Job run](dashboard/job_runs.png)
+
+
 ## Roadmap
 - Silver and Gold tables for order events
 - Scheduled runs
