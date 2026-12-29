@@ -2,10 +2,10 @@
 
 This project explores how food delivery sales and cancellations behave, including the effect of rain. Order data is simulated and combined with weather data from Open-Meteo, processed through Bronze, Silver and Gold layers, and shown in a Databricks dashboard.
 
-**Status:** In progress.
+**Status:** Version 1 complete. Streaming and scheduling are planned.
 
 ## Architecture
-![Architecture diagram](docs/Raincheck_%20Food%20Delivery%20Data%20Pipeline.drawio.png)
+![Architecture diagram](docs/Raincheck%20Food%20Delivery%20Data%20Pipeline.drawio.png)
 
 ## Dashboard
 ![Dashboard](dashboard/dashboard.png)
