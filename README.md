@@ -5,7 +5,7 @@ This project explores how food delivery sales and cancellations behave, includin
 **Status:** Version 2 complete.
 
 ## Architecture
-![Architecture diagram](docs/Raincheck%20Food%20Delivery%20Data%20Pipeline.drawio.png)
+![Architecture diagram](docs/Raincheck%20Food%20Delivery%20Data%20Pipeline.png)
 
 ## Dashboard
 ![Dashboard](dashboard/raincheck.png)
