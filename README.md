@@ -2,13 +2,13 @@
 
 This project explores how food delivery sales and cancellations behave, including the effect of rain. Order data is simulated and combined with weather data from Open-Meteo, processed through Bronze, Silver and Gold layers, and shown in a Databricks dashboard.
 
-**Status:** Core pipeline, Auto Loader ingestion and job orchestration complete.
+**Status:** Core pipeline, Auto Loader ingestion, job orchestration and data quality checks complete.
 
 ## Architecture
 ![Architecture diagram](docs/Raincheck%20Food%20Delivery%20Data%20Pipeline.drawio.png)
 
 ## Dashboard
-![RainCheck dashboard](dashboard/raincheck.png)
+![Dashboard](dashboard/raincheck.png)
 
 ## Findings (simulated data)
 | Day type | Avg orders per city per day | Cancellation % |
@@ -20,14 +20,13 @@ The rain effect was deliberately built into the generated orders. These results
 show the pipeline carries it through correctly, not real-world behaviour.
 
 ## Orchestration and streaming
-- A Lakeflow job runs seven tasks in dependency order (started manually).
-- Auto Loader ingests simulated order status events into Bronze.
+- A Lakeflow job runs eight tasks in dependency order (started manually).
+- A quality gate stops Gold from building if the data checks fail.
+- Auto Loader ingests simulated order status events into Bronze, in triggered batches.
 
-![Job run](dashboard/job_runs.png)
-
+![Job graph](dashboard/job_graph.png)
 
 ## Roadmap
 - Silver and Gold tables for order events
 - Scheduled runs
-- More data quality checks
 - Review sentiment
