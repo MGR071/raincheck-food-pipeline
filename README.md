@@ -20,13 +20,14 @@ The rain effect was deliberately built into the generated orders. These results
 show the pipeline carries it through correctly, not real-world behaviour.
 
 ## Orchestration and streaming
-- A Lakeflow job runs eight tasks in dependency order (started manually).
-- A quality gate stops Gold from building if the data checks fail.
-- Auto Loader ingests simulated order status events into Bronze, in triggered batches.
+- A Lakeflow job runs ten tasks in dependency order (started manually).
+- A quality gate stops the sales Gold table from building if the data checks fail.
+- Auto Loader ingests simulated order status events in triggered batches,
+  processed through Bronze, Silver and Gold.
 
 ![Job graph](dashboard/job_graph.png)
 
 ## Roadmap
-- Silver and Gold tables for order events
 - Scheduled runs
+- Quality checks for order events
 - Review sentiment
